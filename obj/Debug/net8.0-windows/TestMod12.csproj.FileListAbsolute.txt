@@ -1,0 +1,17 @@
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\bin\Debug\net8.0-windows\TestMod12.exe
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\bin\Debug\net8.0-windows\TestMod12.deps.json
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\bin\Debug\net8.0-windows\TestMod12.runtimeconfig.json
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\bin\Debug\net8.0-windows\TestMod12.dll
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\bin\Debug\net8.0-windows\TestMod12.pdb
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\obj\Debug\net8.0-windows\TestMod12.csproj.GenerateResource.cache
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\obj\Debug\net8.0-windows\TestMod12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\obj\Debug\net8.0-windows\TestMod12.AssemblyInfoInputs.cache
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\obj\Debug\net8.0-windows\TestMod12.AssemblyInfo.cs
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\obj\Debug\net8.0-windows\TestMod12.csproj.CoreCompileInputs.cache
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\obj\Debug\net8.0-windows\TestMod12.dll
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\obj\Debug\net8.0-windows\refint\TestMod12.dll
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\obj\Debug\net8.0-windows\TestMod12.pdb
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\obj\Debug\net8.0-windows\TestMod12.genruntimeconfig.cache
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\obj\Debug\net8.0-windows\ref\TestMod12.dll
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\obj\Debug\net8.0-windows\Mod12.Form1.resources
+C:\Users\naufa\Documents\SMT6\LatihanKpl\TestMod12\obj\Debug\net8.0-windows\TestMod12.csproj.AssemblyReference.cache
